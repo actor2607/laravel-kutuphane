@@ -1,0 +1,60 @@
+{
+  "ogrenci": [
+    {
+      "type": "item",
+      "icon": "ti ti-home",
+      "text": "Anasayfa",
+      "href": "index.php",
+      "i18n": "Home"
+    },
+    {
+      "type": "caption",
+      "text": "Kişisel",
+      "i18n": "Personal",
+      "icon": "ti ti-dashboard"
+    },
+    {
+      "type": "item",
+      "icon": "ti ti-clock",
+      "text": "Haftalık Plan",
+      "href": "../dashboard/index.html",
+      "i18n": "Weekly Plan"
+    },
+    {
+      "type": "item",
+      "icon": "ti ti-calendar-stats",
+      "text": "Ajandam",
+      "href": "../dashboard/analytics.html",
+      "i18n": "My Agenda"
+    },
+    {
+      "type": "item",
+      "icon": "ti ti-trending-up",
+      "text": "Değerlendirmeler",
+      "href": "../dashboard/finance.html",
+      "i18n": "Evaluations"
+    }
+  ],
+  "ogretmen": [
+    {
+      "type": "item",
+      "icon": "ti ti-home",
+      "text": "Öğretmen Paneli",
+      "href": "ogretmen-panel.php",
+      "i18n": "Teacher Panel"
+    },
+    {
+      "type": "caption",
+      "text": "Yönetim",
+      "i18n": "Management",
+      "icon": "ti ti-user-cog"
+    },
+    {
+      "type": "item",
+      "icon": "ti ti-users",
+      "text": "Öğrenci Takibi",
+      "href": "ogrenci-takip.php",
+      "i18n": "Student Tracking"
+    }
+  ]
+}

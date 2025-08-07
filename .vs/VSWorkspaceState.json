@@ -1,0 +1,17 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\app",
+    "\\app\\Http",
+    "\\app\\Mail",
+    "\\public",
+    "\\public\\assets\\js",
+    "\\resources",
+    "\\resources\\views",
+    "\\resources\\views\\auth",
+    "\\resources\\views\\emails",
+    "\\routes"
+  ],
+  "SelectedNode": "\\app\\Http\\Controllers\\SupheliOnayController.php",
+  "PreviewInSolutionExplorer": false
+}

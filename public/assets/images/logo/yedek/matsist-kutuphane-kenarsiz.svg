@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg baseProfile="full" height="350px" version="1.1" width="1200px" xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><style type="text/css"><![CDATA[
+@font-face {
+    font-family: 'Audiowide';
+    src: url('Audiowide-Regular.ttf');
+}
+text.matsist {
+    letter-spacing: 8px;
+}
+]]></style></defs><text class="matsist" fill="black" font-family="Audiowide" font-size="130px" text-anchor="middle" x="600.0px" y="120px">MATSİST</text><text fill="black" font-family="Audiowide" font-size="100px" text-anchor="middle" x="600.0px" y="220px">kütüphane</text></svg>
